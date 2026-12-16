@@ -36,4 +36,4 @@ screenshots/          前端运行截图
 
 - `upload_to_mc.py` 里的 `ak` / `sk` 是占位符，运行前换成自己的 AccessKey；项目名 `motor_data_pro`、MaxCompute 表结构按脚本里的建表语句创建。
 - 原始数据 `data_12k_10c.csv`（23 MB）和中间结果 `cwru_bearing_simple.csv` 未随仓库分发，需从 CWRU 轴承数据集（Case Western Reserve University Bearing Data Center）自行准备。
-- 前端：`cd frontend && npm install && npm run dev`（本机 `localhost:8084`）；EAS 在线服务的调用地址与 Token 在前端配置里填写，不在仓库内。
+- 前端：`cd frontend && npm install && npm run dev`（默认 `localhost:8080`）；EAS 在线服务的调用地址与 Token 在前端配置里填写，不在仓库内。
