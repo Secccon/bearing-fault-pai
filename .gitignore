@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+data_12k_10c.csv
+cwru_bearing_simple.csv
